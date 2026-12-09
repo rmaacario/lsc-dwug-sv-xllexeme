@@ -22,7 +22,7 @@ and compared both with the human scores.
 
 These are over all 44 words. APD follows the human ranking closely. *Uppslag* and *sittning*, which the annotators judged to have changed the most, are among the highest APD scores, and words they judged unchanged, like *bolagsstämma* and *kokärt*, are among the lowest. The full table is in the notebook.
 
-The notebook shows a warning that one usage is longer than the model's 128-token limit. XL-Lexeme cuts long inputs around the marked target word, so the target is still inside what the model reads.
+The notebook shows a warning that some usages are longer than the model's 128-token limit. XL-Lexeme cuts long inputs around the marked target word, so the target is still inside what the model reads.
 
 The human scores come from annotations of these same usages, which is how DWUGs are normally evaluated. So these numbers are not directly comparable to results on usages sampled from the whole corpus.
 
